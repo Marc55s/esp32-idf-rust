@@ -12,15 +12,14 @@
       dockerArchive = pkgs.dockerTools.pullImage {
         imageName = "espressif/idf-rust";
         imageDigest =
-          "sha256:57b0b7c59288e4dcfa5143fe494ac4e145d3a78ff1e61cb772b78d17935aa051";
-        sha256 = "sha256-fNPeDsS7WAqkrBX60pQdXirLCfKsSKIoGACTTNOp0LA=";
+          "sha256:146ab2f7674cc5d3143db651c3adbc7fbb62a736302c018bc40b2378ca584936";
+        sha256 = "sha256-PN0CwOtbyuLiwiFmH9IChDRm2KmUQYEEsZI/9hfH4ik=";
         finalImageName = "espressif/idf-rust";
         finalImageTag = "all_latest";
       };
 
-      esp_clang_version = "19.1.2_20250225";
-      esp_gcc_version = "14.2.0_20240906";
-
+      esp_clang_version = "20.1.1_20250829";
+      esp_gcc_version = "15.2.0_20250920";
     in rec {
       packages.${system} = {
         toolchain = pkgs.stdenv.mkDerivation {
